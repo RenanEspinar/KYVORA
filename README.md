@@ -1,3 +1,5 @@
+[![Support my work](https://img.shields.io/badge/Donate-Binance%20Pay-F3BA2F?style=for-the-badge&logo=binance&logoColor=black)](https://github.com/RenanEspinar/RenanEspinar/blob/main/DONATE.md)
+
 # LIFTLOG 1.0 · entrega de pruebas
 
 Aplicación Android en Flutter y API FastAPI para registrar sesiones sin conexión, sincronizarlas y compartirlas entre cuentas. **Esta entrega no equivale a un lanzamiento de producción ni completa todo el prompt maestro.**
